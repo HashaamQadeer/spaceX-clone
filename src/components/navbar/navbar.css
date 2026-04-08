@@ -1,0 +1,115 @@
+/* 1. Import the D-DIN font at the very top of your file */
+@import url('https://fonts.cdnfonts.com/css/d-din');
+
+:root {
+    /* Translating --white-90 to a usable color (90% opacity white) */
+    --white-90: rgba(255, 255, 255, 0.9);
+}
+
+/* 2. Update your body styling */
+body {
+    background-color: #121212; 
+    font-family: 'D-DIN', Arial, Verdana, sans-serif;
+    margin: 0;
+}
+
+/* Navbar core styling */
+.navbar {
+    padding: 20px 40px;
+}
+
+.navbar-brand {
+    letter-spacing: 2px;
+    margin-right: 40px;
+}
+
+/* Nav Links */
+.nav-link {
+    color: var(--white-90) !important;
+    cursor: pointer;
+    font-size: .813rem;       /* Roughly 13px */
+    font-weight: 700;
+    line-height: 94%;
+    text-decoration: none;
+    text-transform: uppercase;
+    text-wrap: nowrap;        /* Keeps links like "HUMAN SPACEFLIGHT" on one line */
+    letter-spacing: .09em;
+    
+    /* Keep these to override Bootstrap's default tight spacing */
+    padding-right: 15px !important; 
+    padding-left: 15px !important;
+}
+
+/* Update the hover effect to match */
+.nav-link:hover {
+    color: #ffffff !important; /* Turns pure white on hover */
+}
+
+/* Dropdown Arrow customization */
+.dropdown-toggle::after {
+    vertical-align: middle;
+    margin-left: 5px;
+    font-size: 10px;
+}
+
+/* Customizing the Dropdown Menu */
+.dropdown-menu {
+    background-color: #000;
+    border: none;
+    border-radius: 0;
+    margin-top: 15px;
+    padding: 10px 0;
+}
+
+.dropdown-item {
+    color: white;
+    font-size: 13px;
+    font-weight: bold;
+    padding: 10px 20px;
+    text-transform: uppercase;
+}
+
+.dropdown-item:hover {
+    background-color: transparent;
+    color: #a7a9ac;
+}
+
+.btn-outline-custom {
+    /* Your exact SpaceX typography */
+    color: var(--white-90);
+    font-size: .625rem;       /* Approx 10px */
+    font-weight: 400;
+    line-height: 94%;
+    text-transform: uppercase;
+    text-wrap: nowrap;
+    letter-spacing: 1px;
+    position: relative;
+    top: 1px;
+    
+    /* Structural properties to maintain the button shape and alignment */
+    background-color: transparent;
+    border: 1px solid #333;   /* The faint dark-gray border */
+    padding: 10px 20px;
+    border-radius: 2px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    min-width: 250px;
+}
+
+/* Ensure the hover state still looks right with the new font weight */
+.btn-outline-custom:hover, 
+.btn-outline-custom:focus {
+    border-color: white;
+    color: white;
+    box-shadow: none;
+}
+
+@media (min-width: 992px) {
+    .navbar .nav-item.dropdown:hover .dropdown-menu {
+        display: block;
+        /* Removing the top margin prevents a "gap" where the mouse 
+           might lose the hover state before reaching the menu */
+        margin-top: 0; 
+    }
+}
