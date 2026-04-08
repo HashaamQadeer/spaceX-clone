@@ -2,7 +2,7 @@
     <div class="container-fluid">
         <a class="navbar-brand fw-bold fs-4" href="#">SPACEX</a>
         
-        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#spaceXNav">
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#spaceXNav" aria-controls="spaceXNav" aria-expanded="false" aria-label="Toggle navigation">
             <span class="navbar-toggler-icon"></span>
         </button>
 
@@ -33,7 +33,7 @@
                 </li>
 
                 <li class="nav-item dropdown">
-                    <a class="nav-link " >STARSHIELD</a>
+                    <a class="nav-link" href="#" role="button">STARSHIELD</a>
                     
                 </li>
 
@@ -62,6 +62,16 @@
                     UPCOMING LAUNCHES
                 </button>
                 <ul class="dropdown-menu dropdown-menu-end">
+                    <li><a class="dropdown-item" href="#">STARLINK MISSION</a></li>
+                    <li><a class="dropdown-item" href="#">CREW-8</a></li>
+                </ul>
+            </div>
+
+            <div class="dropdown d-lg-none mt-3">
+                <button class="btn btn-outline-custom dropdown-toggle w-100" type="button" data-bs-toggle="dropdown">
+                    UPCOMING LAUNCHES
+                </button>
+                <ul class="dropdown-menu w-100">
                     <li><a class="dropdown-item" href="#">STARLINK MISSION</a></li>
                     <li><a class="dropdown-item" href="#">CREW-8</a></li>
                 </ul>
