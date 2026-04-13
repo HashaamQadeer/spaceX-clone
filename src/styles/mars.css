@@ -1,0 +1,145 @@
+
+.mars-hero {
+    height: 100vh;
+    width: 100%;
+    background-image: url('../../assets/img-mars/mars_hero_d.jpg'); 
+    background-size: cover;
+    background-position: center;
+    position: relative;
+    background-color: #000;
+}
+
+.mars-overlay {
+    position: absolute;
+    top: 0; left: 0; width: 100%; height: 100%;
+    background: radial-gradient(circle, rgba(0,0,0,0.2) 0%, rgba(0,0,0,0.6) 100%);
+    z-index: 0;
+}
+
+.mars-title {
+    font-size: clamp(3rem, 10vw, 6.5rem);
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: -2px;
+    margin: 0;
+    line-height: 0.9;
+    color: white;
+}
+
+.mars-subtitle {
+    font-size: 0.85rem;
+    letter-spacing: 0.3em;
+    font-weight: 400;
+    color: rgba(255, 255, 255, 0.9);
+}
+
+
+.mars-content-section {
+    min-height: 100vh; 
+    width: 100%;
+    background-size: cover;
+    background-position: center;
+    position: relative;
+    display: flex;
+    align-items: center;
+    padding: 100px 0;
+}
+
+.mars-section-overlay {
+    position: absolute;
+    top: 0; left: 0; right: 0; bottom: 0;
+    background: linear-gradient(to left, rgba(0,0,0,0.8) 0%, rgba(0,0,0,0) 60%);
+    z-index: 0;
+}
+
+
+.why-mars-official {
+    min-height: 100vh;
+    width: 100%;
+    background-color: #000;
+    overflow-x: hidden; 
+    display: flex;
+    align-items: center;
+    padding: 80px 0;
+}
+
+.mars-massive-img {
+    width: 120%; 
+    max-width: none;
+    margin-left: -20%; 
+    filter: drop-shadow(0 0 40px rgba(255, 255, 255, 0.05));
+}
+
+.official-content-padding {
+    padding-right: 10%;
+    padding-left: 2%;
+}
+
+.official-stats-table {
+    border-top: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.stat-row-official {
+    display: flex;
+    justify-content: space-between;
+    padding: 22px 0;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+    font-size: 0.8rem;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+}
+
+.stat-label { font-weight: 700; color: white; }
+.stat-value { font-weight: 400; color: rgba(255, 255, 255, 0.7); }
+
+
+.section-title, .official-section-title {
+    font-size: 2.8rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    color: white;
+}
+
+.section-description, .official-section-description {
+    font-size: 1.05rem;
+    line-height: 1.7;
+    color: rgba(255, 255, 255, 0.85);
+}
+
+.animate-fade-in {
+    animation: fadeInScale 1.8s cubic-bezier(0.19, 1, 0.22, 1) forwards;
+}
+
+@keyframes fadeInScale {
+    from { opacity: 0; transform: scale(1.1); }
+    to { opacity: 1; transform: scale(1); }
+}
+
+
+@media (max-width: 991px) {
+    .official-content-padding {
+        padding: 0 10%;
+        text-align: center;
+    }
+    .mars-massive-img {
+        width: 100%;
+        margin-left: 0;
+        margin-bottom: 50px;
+    }
+    .stat-row-official { text-align: left; }
+}
+
+@media (max-width: 768px) {
+    .mars-hero, .mars-content-section {
+        align-items: flex-end !important;
+        padding-bottom: 15vh;
+        background-position: center !important;
+    }
+
+    .mars-section-overlay {
+        background: linear-gradient(to top, rgba(0,0,0,1) 0%, rgba(0,0,0,0) 70%) !important;
+    }
+
+    .section-title, .official-section-title { font-size: 2rem; }
+    .mars-title { font-size: 2.5rem; letter-spacing: -1px; }
+}

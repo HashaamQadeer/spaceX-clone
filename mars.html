@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mars & Beyond | SpaceX</title>
+    
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    
+    <link rel="stylesheet" href="src/styles/style.css">
+    <link rel="stylesheet" href="src/styles/mars.css"> 
+    <link rel="stylesheet" href="src/components/navbar/navbar.css">
+    <link rel="stylesheet" href="src/components/footer/footer.css">
+</head>
+<body>
+
+    <div id="navbar-placeholder" class="fixed-top w-100" style="z-index: 1030;"></div>
+
+    <section class="mars-hero d-flex align-items-center justify-content-center text-center" 
+         style="background-image: url('assets/img-mars/mars_hero_d.jpg');">
+        <div class="mars-overlay"></div>
+
+        <div class="container position-relative z-1">
+            <div class="row justify-content-center">
+                <div class="col-lg-10 text-white">
+                    <h1 class="mars-title animate-fade-in">Mars & Beyond</h1>
+                    <p class="mars-subtitle text-uppercase mt-3">The road to making humanity multiplanetary</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+  <section class="mars-content-section d-flex align-items-center" style="background-image: url('assets/img-mars/mars_carousel2_card1_d.jpg');">
+    
+    <div class="mars-section-overlay"></div>
+
+    <div class="container position-relative z-1">
+        <div class="row justify-content-end">
+            <div class="col-lg-5 col-md-7 text-white">
+                
+                <h2 class="section-title mb-4">A City On Mars</h2>
+                
+                <p class="section-description">
+                    Establishing a self-sufficient city on Mars will require upwards of one million people and millions of tonnes of cargo to be delivered to the Red planet. By launching more than 10 times per day to maximize transfer windows that open up every approximately 26 months, several thousand Starships will ultimately transfer crew and equipment to build a lasting presence on another world.
+                </p>
+                
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="why-mars-official bg-black">
+    <div class="container-fluid px-0">
+        <div class="row g-0 align-items-center">
+            
+            <div class="col-md-7 col-12 overflow-hidden">
+                <div class="planet-wrapper">
+                    <img src="assets/img-mars/mars_whymars_d.jpg" alt="Mars" class="img-fluid mars-massive-img">
+                </div>
+            </div>
+
+            <div class="col-md-4 col-12 text-white official-content-padding">
+                <h2 class="official-section-title mb-4">WHY MARS?</h2>
+                <p class="official-section-description mb-5">
+                    At an average distance of 140 million miles, Mars is one of Earth's closest habitable neighbors. Mars is about half again as far from the Sun as Earth is, so it still has decent sunlight. It is a little cold, but we can warm it up. Its atmosphere is primarily CO2 with some nitrogen and argon and a few other trace elements, which means that we can grow plants on Mars just by compressing the atmosphere. Gravity on Mars is about 38% of that of Earth, so you would be able to lift heavy things and bound around. Furthermore, the day is remarkably close to that of Earth.
+                </p>
+
+                <div class="official-stats-table">
+                    <div class="stat-row-official">
+                        <span class="stat-label">DIAMETER</span>
+                        <span class="stat-value">6,791 KM / 4,220 MI</span>
+                    </div>
+                    <div class="stat-row-official">
+                        <span class="stat-label">DAY LENGTH</span>
+                        <span class="stat-value">24 HRS 37 MIN</span>
+                    </div>
+                    <div class="stat-row-official">
+                        <span class="stat-label">FORCE OF GRAVITY</span>
+                        <span class="stat-value">38% OF EARTH</span>
+                    </div>
+                    <div class="stat-row-official">
+                        <span class="stat-label">AVG DISTANCE FROM EARTH</span>
+                        <span class="stat-value">225MKM / 140MMI</span>
+                    </div>
+                    <div class="stat-row-official border-0">
+                        <span class="stat-label">AGE</span>
+                        <span class="stat-value">4.5 BILLION YEARS</span>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+    <div id="footer-placeholder"></div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+    <script>
+        fetch('src/components/navbar/navbar.html')
+            .then(response => {
+                if (!response.ok) throw new Error('Navbar fetch failed');
+                return response.text();
+            })
+            .then(data => {
+                document.getElementById('navbar-placeholder').innerHTML = data;
+            })
+            .catch(error => console.error(error));
+
+        // Fetch Footer
+        fetch('src/components/footer/footer.html')
+            .then(response => {
+                if (!response.ok) throw new Error('Footer fetch failed');
+                return response.text();
+            })
+            .then(data => {
+                document.getElementById('footer-placeholder').innerHTML = data;
+            })
+            .catch(error => console.error(error));
+    </script>
+</body>
+</html>

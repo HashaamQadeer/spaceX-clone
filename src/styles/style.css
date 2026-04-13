@@ -1,6 +1,4 @@
-/* =========================================
-   1. GLOBAL STYLES & TYPOGRAPHY
-   ========================================= */
+
 @import url('https://fonts.cdnfonts.com/css/d-din');
 
 :root {
@@ -16,15 +14,11 @@ body {
     -moz-osx-font-smoothing: grayscale;
 }
 
-/* =========================================
-   2. HERO SECTIONS (DESKTOP)
-   ========================================= */
 .hero-section {
     overflow: hidden; 
     background-color: #000; 
 }
 
-/* Video Background Layer */
 .bg-video {
     position: absolute;
     top: 50%;
@@ -38,7 +32,6 @@ body {
     object-fit: cover;
 }
 
-/* Base Typography */
 .hero-title {
     font-size: 3rem;
     text-transform: uppercase;
@@ -56,7 +49,6 @@ body {
     color: var(--white-90);
 }
 
-/* Animated Outline Button */
 .btn-explore {
     position: relative;
     display: inline-flex;
@@ -101,7 +93,6 @@ body {
 
 @media (max-width: 768px) {
     
-    /* Push text to the bottom and handle image "Contain" */
     .hero-section {
         align-items: flex-end !important;
         padding-bottom: 12vh; 
@@ -112,25 +103,21 @@ body {
         background-position: center 25% !important; 
     }
 
-    /* Video Overrides: Resetting dimensions to allow "Contain" and "Transform" */
     .bg-video {
         min-width: 0 !important;
         min-height: 0 !important;
         width: 100% !important;
         height: 100% !important;
         object-fit: contain !important;
-        /* Keeps the video centered while letting the transform handle the position */
         transform: translateX(-50%) translateY(-50%) !important;
         object-position: center 25% !important; 
     }
 
-    /* Flip the Shadow: Bottom-to-Top gradient for readable text on mobile */
     .hero-section > .position-absolute.w-100.h-100,
     .video-overlay {
         background: linear-gradient(to top, rgba(0,0,0,0.95) 0%, rgba(0,0,0,0) 80%) !important;
     }
 
-    /* Mobile Typography Scaling */
     .hero-title {
         font-size: 2.2rem;
         line-height: 1.1;
